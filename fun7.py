@@ -1,3 +1,4 @@
+//Afirma que nota está acima da média
 def amedia(n1, n2, n3):
     media = (n1 + n2 + n3) / 3
     
