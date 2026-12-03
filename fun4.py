@@ -1,3 +1,4 @@
+// Pede 3 números e indica qual o maior
 def maior (a ,b ,c):
    if a > b and a > c:
         return " o maior é o A"
