@@ -1,3 +1,4 @@
+// Medir a área do quadrado
 def medir (altura,largura):
     area = altura * largura
     return  area
