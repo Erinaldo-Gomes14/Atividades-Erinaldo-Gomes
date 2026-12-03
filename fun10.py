@@ -1,4 +1,4 @@
-//Explicr como funciona as variáveis fora e dentro do escopo
+//Explicar como funciona as variáveis fora e dentro do escopo
 
 # ESCOPO GLOBAL: definida fora de qualquer função.
 mglobal = " eu sou global!"
