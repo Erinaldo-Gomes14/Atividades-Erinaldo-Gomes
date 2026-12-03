@@ -1,3 +1,4 @@
+//Recebe uma frase e indica quantas vogais têm nela
 def alfabeto(texto):
     vogais = "aeiouAEIOU"
     contar = 0
