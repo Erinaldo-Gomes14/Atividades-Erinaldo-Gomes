@@ -1,3 +1,4 @@
+//filtra números pares do restantes
 def filtrapares(listanumeros):
     return [num 
             for num in listanumeros 
