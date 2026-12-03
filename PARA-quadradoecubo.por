@@ -1,3 +1,4 @@
+// Exibe o quadrado e o cubo de todos os números de 1 á 10
 programa {
     funcao inicio() {
         inteiro x
