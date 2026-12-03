@@ -1,3 +1,4 @@
+// Código que serve para receber a temperatura de cada mês, indicar a média anual e as temperaturas acima da média
 meses = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"]
 tempmedia = [13]
 
