@@ -1,3 +1,4 @@
+//Pede o cadastro de um nome para o vetor, logo após, pede o nome que deseja buscar, se achar, vai exibir a mensagem "ACHEI !!!", caso contrário, exibirá "NÃO ACHEI ..."
 programa {
     funcao inicio() {
         cadeia nome [5], n2
