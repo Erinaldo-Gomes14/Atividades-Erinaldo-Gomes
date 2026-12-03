@@ -1,3 +1,4 @@
+// Esse código serve para receber 5 números e logo após, enviar a soma dos positivos e dizer quantos negativos existem entre os 5 números
 programa {
     funcao inicio() {
         inteiro q = 0,i,sm = 0,n
