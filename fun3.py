@@ -1,3 +1,4 @@
+// Ele vai ver se o número é par, se for, ele vai retornar "true", se não, 'false'
 def paizin (numero):
     if numero % 2 == 0:
         return "True"
