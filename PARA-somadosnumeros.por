@@ -1,3 +1,4 @@
+// Pede 3 números ao usuário e informa a soma dos números
 programa {
     funcao inicio() {
         inteiro sm = 0,i,n
