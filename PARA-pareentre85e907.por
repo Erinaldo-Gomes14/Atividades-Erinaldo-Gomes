@@ -1,3 +1,4 @@
+// Têm como fim, mostrar os números pares e sua soma, entre os números 85 e 907
 programa {
     funcao inicio() {
        inteiro i,s = 0
