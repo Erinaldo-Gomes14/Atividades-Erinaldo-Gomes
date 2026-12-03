@@ -1,3 +1,4 @@
+// Multiplicação de cada vetor ( "x" e "a" e "m" )
 programa {
     funcao inicio() {
         real a[5],m[5],x
